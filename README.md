@@ -2,12 +2,12 @@
 Budget-App-JavaScript
 Welcome to the Budget App! This project is the result of following a comprehensive YouTube tutorial that guides you through building a budget management application from scratch. With this app, you can efficiently track your income, expenses, and overall budget, gaining better control of your financial situation.
 
-Demo
+## Demo
 You can check out the live demo of the Budget App here. Online Demo of Project :
 
 https://smircodes.github.io/Budget-app/
 
-Features
+## Features
 Income and Expense Tracking: The Budget App allows you to enter your sources of income and expenses, categorizing them for better organization.
 
 Budget Calculation: Based on the provided income and expenses, the app calculates your budget by subtracting expenses from income, giving you a clear overview of your financial status.
@@ -16,7 +16,7 @@ Monthly Reports: Get a comprehensive monthly report that summarizes your income,
 
 Simple and Intuitive Interface: The app boasts a user-friendly interface, making it easy for anyone to navigate and use, even if you have little to no prior experience with budgeting applications.
 
-Usage
+## Usage
 Clone the repository or download the ZIP file.
 
 Open the project in your preferred code editor.
@@ -27,19 +27,19 @@ Start by adding your income and expenses to track your budget. The app will auto
 
 Monitor your budget regularly and adjust your spending to achieve your financial goals.
 
-Technologies Used
+## Technologies Used
 The Budget App was built using the following technologies and tools:
 
 HTML5
 CSS3
 JavaScript
-Credits
+## Credits
 The Budget App tutorial was created by aaramiss.
 
-License
+## License
 The Budget App is released under the MIT License. You are free to use, modify, and distribute this project for personal and commercial purposes.
 
-Feedback and Support
+## Feedback and Support
 If you have any questions, suggestions, or issues with the Budget App, feel free to reach out by creating an issue in the GitHub repository. We welcome any feedback to improve the app and make it even more useful for managing personal finances.
 
 Happy budgeting!
